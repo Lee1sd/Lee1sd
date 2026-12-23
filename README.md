@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # 이건희 · Leegonehee
 
 **Backend Developer**
