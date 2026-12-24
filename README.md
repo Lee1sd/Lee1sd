@@ -6,7 +6,7 @@
 
 Java와 Spring Boot를 기반으로 REST API 개발, 데이터 정합성 검증 및 조회 성능 개선을 경험했습니다.
 
-[Resume](https://github.com/Lee1sd/resume) · [Email](mailto:goenhee02@gmail.com)
+[Resume](https://github.com/Lee1sd/resume) · [Email](mailto:goenhee02@gmail.com) · [potofilo](https://app.notion.com/p/IT_potofoile-406d598a4eb780769147fc54e563117e?source=copy_link)
 
 ## Tech Stack
 
